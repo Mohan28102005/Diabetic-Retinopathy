@@ -1,0 +1,42 @@
+cat > .gitignore <<'EOF'
+# Python caches and pyc
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment folders (common names)
+venv/
+ENV/
+env/
+.venv/
+.backend_venv/
+# If your venv is inside backend/
+backend/bin/
+backend/lib/
+backend/include/
+backend/share/
+
+# PyInstaller
+*.spec
+
+# Model & data files you don't want to push (update as needed)
+*.pth
+*.pt
+*.pkl
+
+# Node (React)
+frontend/node_modules/
+frontend/.vite/
+build/
+dist/
+
+# OS, editor
+.DS_Store
+.vscode/
+*.log
+
+# Env files
+.env
+*.env
+EOF
