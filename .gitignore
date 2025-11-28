@@ -20,10 +20,7 @@ backend/share/
 # PyInstaller
 *.spec
 
-# Model & data files you don't want to push (update as needed)
-*.pth
-*.pt
-*.pkl
+
 
 # Node (React)
 frontend/node_modules/
